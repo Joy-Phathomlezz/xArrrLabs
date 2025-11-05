@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+
+@variant dark (&:where(.dark, .dark *));
+
+
+@theme {
+  --font-cli: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-background: 0 0% 100%;
+  --color-foreground: 240 10% 3.9%;
+  --color-card: 0 0% 100%;
+  --color-card-foreground: 240 10% 3.9%;
+  --color-primary: 142 86% 28%;
+  --color-primary-foreground: 356 29% 98%;
+  --color-secondary: 240 4.8% 95.9%;
+  --color-secondary-foreground: 240 5.9% 10%;
+  --color-muted: 240 4.8% 95.9%;
+  --color-muted-foreground: 240 3.8% 46.1%;
+  --color-accent: 142 76% 36%;
+  --color-accent-foreground: 356 29% 98%;
+  --color-border: 240 5.9% 90%;
+}
+
+.dark {
+  --color-background: 240 10% 3.9%;
+  --color-foreground: 0 0% 98%;
+  --color-card: 240 10% 3.9%;
+  --color-card-foreground: 0 0% 98%;
+  --color-primary: 142 70% 45%;
+  --color-primary-foreground: 144 61% 10%;
+  --color-secondary: 240 3.7% 15.9%;
+  --color-secondary-foreground: 0 0% 98%;
+  --color-muted: 240 3.7% 15.9%;
+  --color-muted-foreground: 240 5% 64.9%;
+  --color-accent: 142 70% 45%;
+  --color-accent-foreground: 144 61% 10%;
+  --color-border: 240 3.7% 15.9%;
+}
+
+.cli-font {
+  font-family: var(--font-cli);
+}
+
